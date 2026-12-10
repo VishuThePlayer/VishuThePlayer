@@ -1,56 +1,32 @@
-<h1 align="center">Hi 👋, I'm Vishu!</h1>
-<h3 align="center">🚀 Passionate Frontend Developer | DSA Enthusiast | Future Full-Stack Ninja</h3>
+<a href="https://vishuu.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img alt="Vitthal Bissa, software engineer. I build backends that stay up and products people pay for." src="./assets/banner-light.svg" width="100%"></picture></a>
+
+<p align="center"><a href="https://vishuu.com"><code>vishuu.com</code></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/vitthal-bissa/"><code>linkedin</code></a> &nbsp;·&nbsp; <a href="https://x.com/vishubissa1"><code>x</code></a> &nbsp;·&nbsp; <a href="https://leetcode.com/u/vimshu/"><code>leetcode</code></a> &nbsp;·&nbsp; <a href="https://codeforces.com/profile/HighSylvie"><code>codeforces</code></a> &nbsp;·&nbsp; <a href="mailto:vishubissa.s@gmail.com"><code>email</code></a></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-about-dark.svg"><img alt="About" src="./assets/h-about-light.svg" width="100%"></picture>
+
+**I build backends that stay up and products people pay for.** Software engineer in Bengaluru, working mostly in Node.js and TypeScript. I've built healthcare and insurance platforms, deployment pipelines and monitoring, and shipped an AI API gateway that has paying customers.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-projects-dark.svg"><img alt="Projects" src="./assets/h-projects-light.svg" width="100%"></picture>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/L95W4wv8nnb9K/giphy.gif" width="250" alt="Coding Animation">
+<a href="https://theboltbay.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-boltbayai-dark.svg"><img alt="BoltBayAI: one API for every AI model, with paying customers" src="./assets/card-boltbayai-light.svg" width="49%"></picture></a>
+<a href="https://github.com/VishuThePlayer/jarvis"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-jarvis-dark.svg"><img alt="Jarvis: AI assistant runtime for terminal, HTTP and Telegram" src="./assets/card-jarvis-light.svg" width="49%"></picture></a>
+<a href="https://vishuu.com/projects/applyer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-applyer-dark.svg"><img alt="Applyer: local-first job search agent" src="./assets/card-applyer-light.svg" width="49%"></picture></a>
+<a href="https://vishuu.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-portfolio-dark.svg"><img alt="vishuu.com: my personal site" src="./assets/card-portfolio-light.svg" width="49%"></picture></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vishutheplayer&label=Profile%20views&color=0e75b6&style=flat" alt="vishutheplayer" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-experience-dark.svg"><img alt="Experience" src="./assets/h-experience-light.svg" width="100%"></picture>
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=vishutheplayer&theme=radical&row=1&column=7" alt="vishutheplayer" /></a>
-</p>
+**Software Engineer · Zmed Healthcare** &nbsp;<sub>Aug 2026 – present</sub>
+- Kafka-driven engine for critical patient alerts in a real-time healthcare messaging platform
+- Prometheus, Grafana and Loki monitoring that cut incident detection time by 60%
 
----
+**Software Developer · Rootz Tech** &nbsp;<sub>Dec 2025 – Aug 2026</sub>
+- Moved a legacy insurance CRM to hexagonal architecture
+- Built the APIs for policies, endorsements, claims and customer management
 
-### 🔥 Languages & Tools
-<p align="left">
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  </a>
-  <a href="https://reactjs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40"/>
-  </a>
-  <a href="https://tailwindcss.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-plain.svg" alt="Tailwind" width="40" height="40"/>
-  </a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img alt="Stack: TypeScript, Node.js, Express, Python, C++, PostgreSQL, Redis, MongoDB, Kafka, React, Next.js, Tailwind CSS, Docker, AWS, Nginx, GitHub Actions, Prometheus, Grafana" src="./assets/stack-light.svg" width="100%"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-activity-dark.svg"><img alt="On GitHub" src="./assets/h-activity-light.svg" width="100%"></picture>
 
-### 📊 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=vishutheplayer&show_icons=true&theme=radical" alt="vishutheplayer Stats" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishutheplayer&layout=compact&theme=radical" alt="vishutheplayer Top Languages" />
-</p>
-
----
-
-### 💥 Fun Facts About Me
-- 🎮 Gamer at heart, coder by day.
-- 🤯 Obsessed with learning new algorithms.
-- 🎨 Love adding animations & crazy CSS effects to projects.
-
----
-
-<p align="center">
-  <img src="https://media.giphy.com/media/3o6ZsY0V1XcqumB2Fq/giphy.gif" width="300" alt="Crazy coding vibes">
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VishuThePlayer/VishuThePlayer/output/snake-dark.svg"><img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/VishuThePlayer/VishuThePlayer/output/snake-light.svg" width="100%"></picture>
