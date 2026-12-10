@@ -25,6 +25,8 @@
 - Moved a legacy insurance CRM to hexagonal architecture
 - Built the APIs for policies, endorsements, claims and customer management
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-stack-dark.svg"><img alt="Stack" src="./assets/h-stack-light.svg" width="100%"></picture>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img alt="Stack: TypeScript, Node.js, Express, Python, C++, PostgreSQL, Redis, MongoDB, Kafka, React, Next.js, Tailwind CSS, Docker, AWS, Nginx, GitHub Actions, Prometheus, Grafana" src="./assets/stack-light.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-activity-dark.svg"><img alt="On GitHub" src="./assets/h-activity-light.svg" width="100%"></picture>
